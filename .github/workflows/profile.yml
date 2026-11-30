@@ -27,7 +27,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          USERNAME: kevinliddel
+          USERNAME: necessarius545
           BRANCH_NAME: "main"
           UTC_OFFSET: 3
           AUTO_PUSH: false
